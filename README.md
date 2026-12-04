@@ -1,21 +1,17 @@
-# Playwright Test Automation
+# Playwright Test Automation & Data Extraction
 
-Automated tests for the SauceDemo web app (UI) and the JSONPlaceholder API, built with Python, Playwright and pytest.
+Automated UI tests, API tests, and a web-to-database data pipeline for SauceDemo and JSONPlaceholder, built with Python, Playwright, pytest, and SQLite.
 
-## What is tested
-
-- Login: valid and invalid credentials
-- Shopping cart: adding a product and opening the cart
-- Checkout: moving through the checkout steps
-- API: GET, POST, DELETE and a negative test (404), including a parametrized test
+## What is included
+- **UI & API Tests:** POM-based login, shopping cart, checkout flows, and API requests (GET, POST, DELETE, 404, parametrized).
+- **Data Pipeline:** Scripts to scrape live product data (`scrape_products.py`), create a local SQLite database (`create_db.py`), clean and store records (`save_products.py`), and query the database (`query_products.py`).
 
 ## How to run
+```bash
+pip install pytest-playwright requests
+playwright install
 
-Install the dependencies:
-
-    pip install pytest-playwright requests
-    playwright install
-
-Run all tests:
-
-    pytest
+# Run tests & pipeline
+pytest
+python create_db.py && python save_products.py && python query_products.py
+```
