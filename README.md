@@ -15,3 +15,10 @@ playwright install
 pytest
 python create_db.py && python save_products.py && python query_products.py
 ```
+## Data quality project
+
+A script uses Playwright to collect product names and prices from SauceDemo and stores them in a SQLite database. Pytest tests then check the data for duplicate products and invalid prices.
+
+## Documentation
+
+Manual QA documents (test plan, test cases, SDLC/STLC, Agile) are in the [docs](docs/) folder.
