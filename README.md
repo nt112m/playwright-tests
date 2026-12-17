@@ -22,3 +22,7 @@ A script uses Playwright to collect product names and prices from SauceDemo and 
 ## Documentation
 
 Manual QA documents (test plan, test cases, SDLC/STLC, Agile) are in the [docs](docs/) folder.
+
+## Test Execution Report
+
+![Test Report](docs/report.png)
